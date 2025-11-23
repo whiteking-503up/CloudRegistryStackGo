@@ -1,0 +1,2 @@
+# CloudRegistryStackGo
+Python script
